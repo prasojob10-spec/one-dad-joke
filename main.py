@@ -32,6 +32,8 @@ def check_line(line):
         raise ValueError("entry line must be a single non-blank line")
     if line != line.strip():
         raise ValueError("entry line must not have leading/trailing whitespace")
+    if line.encode("utf-8").decode("utf-8") != line:
+        raise ValueError("entry line must round-trip as UTF-8")
 
 
 def write_entry(path):
