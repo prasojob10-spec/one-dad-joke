@@ -4,7 +4,7 @@
 This is the entrypoint for make.fun's "One-Line Dad Joke: So Bad It's
 Good" bounty.
 
-When run, it writes one line (110 characters): a dad joke so bad it
+When run, it writes one line (83 characters): a dad joke so bad it
 is good, to /output/entry.txt, the path the make.fun program/v1
 harness reads, and prints the same line to stdout.
 
@@ -13,7 +13,7 @@ The line itself must stay exactly as written in entry.txt.
 import os
 
 # The entry line. Keep this exactly in sync with entry.txt.
-LINE = "My fridge started humming at night, so I taught it the words. Now it sings every time I open it for leftovers."
+LINE = "My calendar's days are numbered, so I bought it a calculator for emotional support."
 
 OUTPUT_PATH = "/output/entry.txt"
 

@@ -8,7 +8,7 @@ An entry for the make.fun bounty
 [One-Line Dad Joke: So Bad It's Good](https://make.fun/bounty/u-jefflie-one-line-dad-joke-so-bad-it-s-good-bb682d34).
 
 `main.py` writes one line — a dad joke so bad it is good — to
-`/output/entry.txt` (UTF-8, 110 characters) and prints the same line
+`/output/entry.txt` (UTF-8, 83 characters) and prints the same line
 to stdout. The line is also kept in `entry.txt`. Fully deterministic:
 no randomness, no clock, no network.
 
